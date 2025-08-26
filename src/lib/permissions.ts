@@ -26,7 +26,7 @@ export const teacher = ac.newRole({
   classroom: [],
 });
 
-export const students = ac.newRole({
+export const student = ac.newRole({
   subject: [],
   stage: [],
   section: [],
